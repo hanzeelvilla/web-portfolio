@@ -58,8 +58,8 @@ export const Projects = () => {
               </CarouselContent>
               {project.media.length > 1 && (
                 <>
-                  <CarouselPrevious className="left-2 ${}" />
-                  <CarouselNext className="right-2" />
+                  <CarouselPrevious className="left-2 cursor-pointer" />
+                  <CarouselNext className="right-2 cursor-pointer" />
                 </>
               )}
             </Carousel>
