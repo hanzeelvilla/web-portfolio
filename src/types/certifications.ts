@@ -5,4 +5,5 @@ export interface Certification {
   issuer: string;
   date: string;
   logo: TechLogo;
+  url: string;
 }

@@ -6,11 +6,15 @@ export const CertificationCard = ({
   issuer,
   date,
   logo,
+  url,
 }: Certification) => {
   return (
-    <div
+    <a
+      href={url}
+      target="_blank"
+      rel="noopener noreferrer"
       style={{ "--tech-hover-color": logo.hoverColor } as CSSProperties}
-      className="group flex items-center justify-between gap-4 rounded-xl border border-slate-200 bg-white p-4 transition-colors duration-300 hover:border-(--tech-hover-color)"
+      className="group flex select-none items-center justify-between gap-4 rounded-xl border border-slate-200 bg-white p-4 transition-colors duration-300 hover:border-(--tech-hover-color) focus:outline-none focus-visible:ring-2 focus-visible:ring-(--tech-hover-color)"
     >
       <div className="flex items-center gap-4">
         <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border-2 border-slate-300 text-slate-600 transition-colors duration-300 group-hover:border-(--tech-hover-color) group-hover:text-(--tech-hover-color)">
@@ -22,6 +26,6 @@ export const CertificationCard = ({
         </div>
       </div>
       <p className="shrink-0 text-sm uppercase text-slate-600">{date}</p>
-    </div>
+    </a>
   );
 };
