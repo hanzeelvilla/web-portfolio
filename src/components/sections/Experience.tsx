@@ -1,6 +1,13 @@
 import { ExperienceCard } from "../ui/ExperienceCard";
 import { workExperienceData } from "../../data";
 
+// Newest first, regardless of the order in workExperience.data.ts.
+const sortedExperience = [...workExperienceData].sort(
+  (a, b) =>
+    b.endDate.localeCompare(a.endDate) ||
+    b.startDate.localeCompare(a.startDate),
+);
+
 export const Experience = () => {
   return (
     <section
@@ -14,9 +21,9 @@ export const Experience = () => {
       </div>
 
       <div className="flex flex-col gap-6 md:gap-8">
-        {workExperienceData.map((experience) => (
+        {sortedExperience.map((experience) => (
           <ExperienceCard
-            key={experience.company}
+            key={`${experience.company}-${experience.startDate}`}
             company={experience.company}
             position={experience.position}
             startDate={experience.startDate}

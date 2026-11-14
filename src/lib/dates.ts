@@ -1,24 +1,10 @@
-const MONTHS = [
-  "jan",
-  "feb",
-  "mar",
-  "apr",
-  "may",
-  "jun",
-  "jul",
-  "aug",
-  "sep",
-  "oct",
-  "nov",
-  "dec",
-];
+const monthYearFormatter = new Intl.DateTimeFormat("en", {
+  month: "short",
+  year: "numeric",
+  timeZone: "UTC",
+});
 
-// Turns "Jul 2026" into a sortable number (year * 12 + month).
-// Unparseable dates sort as oldest so a typo never hides an entry.
-export const monthYearToNumber = (value: string): number => {
-  const [month, year] = value.trim().split(/\s+/);
-  const monthIndex = MONTHS.indexOf(month?.slice(0, 3).toLowerCase() ?? "");
-  const yearNumber = Number(year);
-  if (monthIndex === -1 || !Number.isInteger(yearNumber)) return -Infinity;
-  return yearNumber * 12 + monthIndex;
-};
+// Turns an ISO date ("2026-07-01") into "Jul 2026". Formatted in UTC so the
+// month never shifts with the visitor's timezone.
+export const formatMonthYear = (isoDate: string): string =>
+  monthYearFormatter.format(new Date(isoDate));

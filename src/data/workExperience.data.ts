@@ -4,8 +4,8 @@ export const workExperienceData: WorkExperience[] = [
   {
     company: "OpenChambas",
     position: "Software Engineer Intern",
-    startDate: "Oct 2025",
-    endDate: "Jun 2026",
+    startDate: "2025-10-01",
+    endDate: "2026-06-01",
     responsibilities: [
       {
         id: "openchambas-bullet-1",

@@ -1,4 +1,5 @@
 import { FaArrowRightLong } from "react-icons/fa6";
+import { formatMonthYear } from "../../lib/dates";
 import type { WorkExperience } from "../../types/workExperience";
 
 export const ExperienceCard = ({
@@ -13,7 +14,7 @@ export const ExperienceCard = ({
       <div className="grid gap-0 md:grid-cols-[260px_1fr]">
         <div className="flex flex-col gap-4 border-b border-slate-200 bg-slate-50 p-6 md:border-b-0 md:border-r md:px-8 md:pb-8 md:pt-12">
           <p className="text-xs font-semibold uppercase text-slate-500">
-            {startDate} - {endDate}
+            {formatMonthYear(startDate)} - {formatMonthYear(endDate)}
           </p>
 
           <div className="space-y-1">

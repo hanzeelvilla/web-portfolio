@@ -1,3 +1,4 @@
+import { formatMonthYear } from "../../lib/dates";
 import type { Education } from "../../types";
 
 type EducationCardProps = Education & {
@@ -21,7 +22,7 @@ export const EducationCard = ({
       <p className="text-lg font-semibold text-slate-800">{degree}</p>
       <p className="text-sm font-semibold text-slate-600">{institution}</p>
       <p className="mt-1 text-sm uppercase text-slate-600">
-        {startDate} - {endDate}
+        {formatMonthYear(startDate)} - {formatMonthYear(endDate)}
       </p>
     </div>
   );

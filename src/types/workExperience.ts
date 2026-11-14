@@ -1,8 +1,8 @@
 export interface WorkExperience {
   company: string;
   position: string;
-  startDate: string;
-  endDate: string;
+  startDate: string; // ISO (YYYY-MM-DD)
+  endDate: string; // ISO (YYYY-MM-DD)
   responsibilities: responsibility[];
 }
 

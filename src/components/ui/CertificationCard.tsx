@@ -1,4 +1,5 @@
 import type { CSSProperties } from "react";
+import { formatMonthYear } from "../../lib/dates";
 import type { Certification } from "../../types";
 
 export const CertificationCard = ({
@@ -25,7 +26,9 @@ export const CertificationCard = ({
           <p className="text-sm text-slate-500">{issuer}</p>
         </div>
       </div>
-      <p className="shrink-0 text-sm uppercase text-slate-600">{date}</p>
+      <p className="shrink-0 text-sm uppercase text-slate-600">
+        {formatMonthYear(date)}
+      </p>
     </a>
   );
 };

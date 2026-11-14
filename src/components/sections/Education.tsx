@@ -1,16 +1,15 @@
 import { certificationsData, educationData } from "../../data";
 import { CertificationCard } from "../ui/CertificationCard";
 import { EducationCard } from "../ui/EducationCard";
-import { monthYearToNumber } from "../../lib/dates";
 
 // Newest first, regardless of the order in the data files.
 const sortedEducation = [...educationData].sort(
   (a, b) =>
-    monthYearToNumber(b.endDate) - monthYearToNumber(a.endDate) ||
-    monthYearToNumber(b.startDate) - monthYearToNumber(a.startDate),
+    b.endDate.localeCompare(a.endDate) ||
+    b.startDate.localeCompare(a.startDate),
 );
-const sortedCertifications = [...certificationsData].sort(
-  (a, b) => monthYearToNumber(b.date) - monthYearToNumber(a.date),
+const sortedCertifications = [...certificationsData].sort((a, b) =>
+  b.date.localeCompare(a.date),
 );
 
 export const Education = () => {
