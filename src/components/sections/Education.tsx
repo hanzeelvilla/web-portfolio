@@ -1,6 +1,17 @@
 import { certificationsData, educationData } from "../../data";
 import { CertificationCard } from "../ui/CertificationCard";
 import { EducationCard } from "../ui/EducationCard";
+import { monthYearToNumber } from "../../lib/dates";
+
+// Newest first, regardless of the order in the data files.
+const sortedEducation = [...educationData].sort(
+  (a, b) =>
+    monthYearToNumber(b.endDate) - monthYearToNumber(a.endDate) ||
+    monthYearToNumber(b.startDate) - monthYearToNumber(a.startDate),
+);
+const sortedCertifications = [...certificationsData].sort(
+  (a, b) => monthYearToNumber(b.date) - monthYearToNumber(a.date),
+);
 
 export const Education = () => {
   return (
@@ -14,11 +25,11 @@ export const Education = () => {
             Education
           </h2>
           <div className="flex flex-col">
-            {educationData.map((education, index) => (
+            {sortedEducation.map((education, index) => (
               <EducationCard
-                key={education.institution}
+                key={education.degree}
                 {...education}
-                isLast={index === educationData.length - 1}
+                isLast={index === sortedEducation.length - 1}
               />
             ))}
           </div>
@@ -29,7 +40,7 @@ export const Education = () => {
             Certifications
           </h2>
           <div className="flex flex-col gap-4">
-            {certificationsData.map((certification) => (
+            {sortedCertifications.map((certification) => (
               <CertificationCard key={certification.name} {...certification} />
             ))}
           </div>

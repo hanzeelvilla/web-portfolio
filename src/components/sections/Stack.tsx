@@ -16,7 +16,10 @@ export const Stack = () => {
             <p className="text-lg font-semibold text-slate-800">Languages</p>
             <div className="flex w-full flex-col gap-3 md:w-auto md:flex-row md:gap-4">
               {techStackData.languages.map((column, index) => (
-                <div key={index} className="flex w-full flex-col gap-3 md:w-auto">
+                <div
+                  key={index}
+                  className="flex w-full flex-col gap-3 md:w-auto"
+                >
                   {column.map((tech) => (
                     <TechPill key={tech.name} tech={tech} />
                   ))}
