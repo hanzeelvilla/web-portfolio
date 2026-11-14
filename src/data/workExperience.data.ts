@@ -1,4 +1,14 @@
 import type { WorkExperience } from "../types/workExperience";
+import {
+  expressJsLogo,
+  javascriptLogo,
+  mongoDbLogo,
+  nextJsLogo,
+  postgreSqlLogo,
+  reactLogo,
+  tailwindCssLogo,
+  typescriptLogo,
+} from "./techLogos.data";
 
 export const workExperienceData: WorkExperience[] = [
   {
@@ -20,6 +30,13 @@ export const workExperienceData: WorkExperience[] = [
         text: "Led the Internationalization (i18n) strategy, implementing full bilingual support (English and Spanish) to broaden the platform's accessibility for a global talent market.",
       },
     ],
+    technologies: [
+      javascriptLogo,
+      reactLogo,
+      tailwindCssLogo,
+      expressJsLogo,
+      mongoDbLogo,
+    ],
   },
   {
     company: "Hosync",
@@ -38,6 +55,13 @@ export const workExperienceData: WorkExperience[] = [
         id: "hosync-bullet-3",
         text: "Accelerated feature delivery and resolved complex UI/logic issues across the platform by leveraging AI-assisted development workflows, maintaining high code quality and system reliability.",
       },
+    ],
+    technologies: [
+      typescriptLogo,
+      reactLogo,
+      nextJsLogo,
+      tailwindCssLogo,
+      postgreSqlLogo,
     ],
   },
 ];

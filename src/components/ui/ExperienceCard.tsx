@@ -1,6 +1,7 @@
 import { FaArrowRightLong } from "react-icons/fa6";
 import { formatMonthYear } from "../../lib/dates";
 import type { WorkExperience } from "../../types/workExperience";
+import { TechPill } from "./TechPill";
 
 export const ExperienceCard = ({
   company,
@@ -8,6 +9,7 @@ export const ExperienceCard = ({
   startDate,
   endDate,
   responsibilities,
+  technologies,
 }: WorkExperience) => {
   return (
     <article className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-[0_10px_30px_rgba(15,23,42,0.08)]">
@@ -38,6 +40,14 @@ export const ExperienceCard = ({
               </div>
             ))}
           </div>
+
+          {technologies.length > 0 && (
+            <div className="mt-6 flex flex-wrap gap-3 border-t border-slate-200 pt-6">
+              {technologies.map((tech) => (
+                <TechPill key={tech.name} tech={tech} />
+              ))}
+            </div>
+          )}
         </div>
       </div>
     </article>

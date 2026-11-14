@@ -33,6 +33,7 @@ export const Experience = () => {
             startDate={experience.startDate}
             endDate={experience.endDate}
             responsibilities={experience.responsibilities}
+            technologies={experience.technologies}
           />
         ))}
       </div>
