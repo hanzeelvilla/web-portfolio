@@ -1,7 +1,7 @@
 import type { TechLogo } from "./techLogo";
 
 export interface TechStack {
-  languages: TechLogo[];
+  languages: TechLogo[][];
   frontend: TechLogo[];
   backend: TechLogo[];
   devops: TechLogo[];

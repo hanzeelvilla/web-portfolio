@@ -17,6 +17,7 @@ import {
   SiPython,
   SiReact,
   SiRust,
+  SiSupabase,
   SiTailwindcss,
   SiTypescript,
   SiVercel,
@@ -96,6 +97,12 @@ export const rustLogo: TechLogo = {
   name: "Rust",
   Icon: SiRust,
   hoverColor: "#B7410E",
+};
+
+export const supabaseLogo: TechLogo = {
+  name: "Supabase",
+  Icon: SiSupabase,
+  hoverColor: "#3FCF8E",
 };
 
 export const nextJsLogo: TechLogo = {

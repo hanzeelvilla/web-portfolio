@@ -51,7 +51,7 @@ export const talksData: Talk[] = [
     summary:
       "A talk exploring the potential of connecting everyday solutions and web technologies to the Internet of Things. Geared toward JavaScript and software developers, demonstrating how to bridge the digital and physical worlds.",
     banner: iotOrientedBanner,
-    topics: [javascriptLogo, iotLogo],
+    topics: [javascriptLogo, arduinoLogo, iotLogo],
     language: "Spanish",
     format: "In person",
     postUrl:

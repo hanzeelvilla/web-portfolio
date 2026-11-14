@@ -1,7 +1,9 @@
 import type { TechStack } from "../types";
 import {
   azureLogo,
+  cLogo,
   cloudflareLogo,
+  cppLogo,
   dockerLogo,
   expressJsLogo,
   gitLogo,
@@ -14,13 +16,18 @@ import {
   postgreSqlLogo,
   pythonLogo,
   reactLogo,
+  rustLogo,
+  supabaseLogo,
   tailwindCssLogo,
   typescriptLogo,
   vercelLogo,
 } from "./techLogos.data";
 
 export const techStackData: TechStack = {
-  languages: [typescriptLogo, javascriptLogo, pythonLogo],
+  languages: [
+    [typescriptLogo, javascriptLogo, pythonLogo],
+    [rustLogo, cppLogo, cLogo],
+  ],
   frontend: [reactLogo, nextJsLogo, tailwindCssLogo],
   backend: [
     nodeJsLogo,
@@ -29,6 +36,7 @@ export const techStackData: TechStack = {
     mySqlLogo,
     postgreSqlLogo,
     mongoDbLogo,
+    supabaseLogo,
   ],
   devops: [gitLogo, dockerLogo, azureLogo, cloudflareLogo, vercelLogo],
 };
