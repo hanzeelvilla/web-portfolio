@@ -14,7 +14,8 @@ export const ExperienceCard = ({
       <div className="grid gap-0 md:grid-cols-[260px_1fr]">
         <div className="flex flex-col gap-4 border-b border-slate-200 bg-slate-50 p-6 md:border-b-0 md:border-r md:px-8 md:pb-8 md:pt-12">
           <p className="text-xs font-semibold uppercase text-slate-500">
-            {formatMonthYear(startDate)} - {formatMonthYear(endDate)}
+            {formatMonthYear(startDate)} -{" "}
+            {endDate ? formatMonthYear(endDate) : "Present"}
           </p>
 
           <div className="space-y-1">
