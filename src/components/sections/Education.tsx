@@ -34,7 +34,7 @@ export const Education = () => {
           </div>
         </div>
 
-        <div>
+        <div id="certifications" className="scroll-mt-24">
           <h2 className="mb-8 text-center text-4xl font-bold tracking-tight text-slate-800 md:text-left">
             Certifications
           </h2>

@@ -8,6 +8,7 @@ const navigationLinks = [
   { label: "Talks", href: "#talks" },
   { label: "Stack", href: "#stack" },
   { label: "Education", href: "#education" },
+  { label: "Certifications", href: "#certifications" },
 ];
 
 export const Navbar = () => {
