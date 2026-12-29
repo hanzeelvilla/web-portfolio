@@ -1,3 +1,4 @@
+import { FaAws } from "react-icons/fa6";
 import {
   SiArduino,
   SiC,
@@ -139,6 +140,12 @@ export const azureLogo: TechLogo = {
   name: "Azure",
   Icon: VscAzure,
   hoverColor: "#0078D4",
+};
+
+export const awsLogo: TechLogo = {
+  name: "AWS",
+  Icon: FaAws,
+  hoverColor: "#FF9900",
 };
 
 export const dockerLogo: TechLogo = {
